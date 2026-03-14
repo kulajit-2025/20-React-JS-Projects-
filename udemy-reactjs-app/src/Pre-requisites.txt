@@ -1,0 +1,56 @@
+=========================================================
+  How to Install ReactJS on Windows: Step-by-Step Guide
+=========================================================
+https://www.geeksforgeeks.org/how-to-install-reactjs-on-windows/
+
+---------------------------------------------------------
+===============================
+       Before Beginning
+===============================
+1. HTML
+2. CSS
+3. JavaScript - Link to JS Refresher on MDN 
+4. NPM
+5. Git - Preferrable for making Git Commits (Visit ~ https://git.scm.com)
+
+============================================
+      What you need on your Machine.?
+============================================
+1. NodeJS - Download and install from https://nodejs.org
+2. Code Editor - VSCode, Atom, Sublime Text, Notepad, Notepad++, WebStorm
+3. NPM, NPX - Are installed when you install NodeJS
+4. Important Commands -
+   ~ Open a Terminal on your Machine and run the Command >> node --version (To see what Version of NodeJS you're running.)
+   ~ A version higher than 12 is preferred. 
+   ~ Also run >> npm --version (To see what Version of NPM you're running.)
+              >> npx --version (To see what Version of NPX you're running.)
+              >> node (Used to give CommandLine for NodeJS. In NodeJS CommandLine, type ".help" for more information.) 
+              >> Ctrl + C (To exit from NodeJS CommandLine.)
+5. A GitHub Account to access and download Source Code files.
+
+========================================================
+          Projects Outline and Objectives
+========================================================
+By the end of each of the Projects, you should be able to do each of the items listed below.
+
+0. Setup
+    ~ Installing all required Softwares.
+    ~ Creating a basic React App.
+    ~ Going through the basic React App Code.
+
+==================================
+ReactJS Git Repository - Trainer
+==================================
+https://github.com/SankThomas/react-course
+
+Command to clone the Git Repository at your Machine Folder
+-----------------------------------------------------------
+>> git clone https://github.com/SankThomas/react-course.git
+
+Command to Commit Code Changes to GitHub
+-----------------------------------------
+>> git add 1-counter-App
+>> git commit -m "Counter App Project using ReactJS"
+>> git push
+
+

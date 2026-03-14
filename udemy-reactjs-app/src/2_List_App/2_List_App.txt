@@ -1,0 +1,12 @@
+=======================================
+Project 2 - List App using React JS
+Date - 01 MAY 2025, Thursday
+=======================================
+
+Get and display a list of Users.
+Delete a User from the list.
+Use Hooks to change the State Of the Application.
+Learn to use Stateful Components.
+Learn to use Stateless Components.
+Learn to define Components from Simple Buttons to Complex functionalities.
+

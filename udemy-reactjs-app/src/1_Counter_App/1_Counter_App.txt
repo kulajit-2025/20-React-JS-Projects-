@@ -1,0 +1,8 @@
+=======================================
+Project 1 - Counter App using React JS
+Date - 29 APR 2025, Tuesday
+=======================================
+
+Build a simple Counter.
+Increment and Decrement Counter using Button Interations from the User.
+

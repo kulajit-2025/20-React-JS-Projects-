@@ -1,0 +1,17 @@
+=======================================
+Project 3 - ToDo List App using React JS
+Date - 04 MAY 2025, Sunday
+=======================================
+
+Use controlled inputs in React JS.
+Build a simple Form in React JS.
+Access inputs in React JS.
+Display a list of items typed in the input.
+Learn to use Props.
+Learn Object Destructuring.
+Learn to extract Components.
+Save items to Local Storage.
+Install External Packages using 'npm'.
+Delete an item from a list of items.
+Edit an item from a list of items.
+
